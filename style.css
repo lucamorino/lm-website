@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  --font: 'Space Mono', 'Courier New', Courier, monospace;
+  --bg: #0a0a0b;
+  --fg: #f2f2ef;
+  --muted: #8c8c88;
+  --line: #232323;
+  --accent-green: #5dee67;
+  --accent-pink: #ff5cbf;
+  --accent-blue: #6f8dff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.6em 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.15rem; }
+h3 { font-size: 0.95rem; color: var(--muted); }
+
+p {
+  margin: 0 0 1em 0;
+}
+
+a {
+  color: var(--accent-green);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+  background-color: var(--accent-green);
+  color: var(--bg);
+}
+
+a:visited {
+  color: var(--accent-green);
+}
+
+a.pink { color: var(--accent-pink); }
+a.pink:hover { background-color: var(--accent-pink); color: var(--bg); }
+
+a.blue { color: var(--accent-blue); }
+a.blue:hover { background-color: var(--accent-blue); color: var(--bg); }
+
+.wrap {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+header.site {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+header.site .name {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--fg);
+}
+
+header.site .name:hover {
+  background: none;
+  color: var(--accent-green);
+}
+
+nav.site {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+}
+
+nav.site a.current {
+  color: var(--fg);
+  border-bottom: 1px solid var(--accent-green);
+}
+
+nav.site a.current:hover {
+  background: none;
+  color: var(--fg);
+}
+
+main {
+  flex: 1;
+  padding-bottom: 4rem;
+}
+
+.tagline {
+  color: var(--muted);
+  margin-bottom: 2.5rem;
+}
+
+.bio p {
+  max-width: 62ch;
+}
+
+section.contact {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.contact ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+footer.site {
+  border-top: 1px solid var(--line);
+  padding: 1.5rem 0 2.5rem 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+/* works listing */
+
+.work {
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.work:last-child {
+  border-bottom: none;
+}
+
+.work .meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.8em;
+}
+
+.work p {
+  max-width: 65ch;
+}
+
+.work .links {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.work .credits {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.work .credits strong {
+  color: var(--fg);
+  font-weight: 400;
+}
+
+.awards {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
